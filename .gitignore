@@ -1,0 +1,27 @@
+# 只允许项目代码 + README + LICENSE 进仓库；ROM / 成品 / 补丁 / 素材一律排除
+*.md
+!README.md
+*.bin
+*.ips
+*.zip
+*.7z
+*.rar
+
+# 构建输出
+out/
+out_test/
+__pycache__/
+*.py[cod]
+.venv/
+
+# 素材图 / 信息图源 / 私有发版物料
+materials/
+release_private/
+notes/
+*.png
+*.svg
+*.html
+
+# 系统文件
+.DS_Store
+Thumbs.db
